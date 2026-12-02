@@ -1,5 +1,14 @@
 # Changelog
 
+## [3.0.0] - 2026-12-03 (development branch)
+
+- Added canonical RTX and optional VISION profile, mode routing, governed autonomy, memory and orchestration contracts.
+- Added a bounded model-backed concurrent text runtime, separate synthesis/review, live smoke benchmark runner and tests.
+- Replaced unmanaged-overwriting installers with scoped preview/apply/rollback.
+- Preserved legacy documentation; removed stale feature claims from current README. Live results remain pending until observed.
+
+# Changelog
+
 All notable changes to the RTX-Core-Framework will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),

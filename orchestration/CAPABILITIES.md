@@ -1,0 +1,2 @@
+# Capability detection
+For each host, determine available read, local edit, external write, shell, scheduling, memory, delegation and verification capabilities from actual tools. Unknown means unavailable. Respect account permissions and user scope. Do not infer access from brand/model names. Chat-only adapters return text or drafts; connected actions require host tools. A mode is not a worker. A schema is not an execution engine. A memory contract is not a persistence service.

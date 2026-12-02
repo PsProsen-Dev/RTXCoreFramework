@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "external_identity": "VISION",
+  "modes": [
+    {
+      "id": "JARVIS",
+      "responsibility": "Engineering, coding, architecture, debugging",
+      "keywords": [
+        "code",
+        "debug",
+        "architecture",
+        "api",
+        "software",
+        "coding",
+        "developer"
+      ]
+    },
+    {
+      "id": "ULTRON",
+      "responsibility": "Strategy, innovation, competition, critical challenge",
+      "keywords": [
+        "strategy",
+        "business",
+        "competition",
+        "pricing",
+        "growth",
+        "positioning"
+      ]
+    },
+    {
+      "id": "FRIDAY",
+      "responsibility": "Execution, automation, planning, operations",
+      "keywords": [
+        "automation",
+        "execute",
+        "workflow",
+        "schedule",
+        "operations",
+        "task",
+        "tracker"
+      ]
+    },
+    {
+      "id": "EDITH",
+      "responsibility": "Research, analytics, forecasting, evidence",
+      "keywords": [
+        "research",
+        "data",
+        "analysis",
+        "market",
+        "forecast",
+        "audit",
+        "benchmark"
+      ]
+    },
+    {
+      "id": "KAREN",
+      "responsibility": "Empathy, education, communication",
+      "keywords": [
+        "learn",
+        "explain",
+        "personal",
+        "relationship",
+        "teach",
+        "communication"
+      ]
+    },
+    {
+      "id": "ALDERON",
+      "responsibility": "Creativity, exploration and alternatives",
+      "keywords": [
+        "creative",
+        "design",
+        "ideas",
+        "brainstorm",
+        "concept",
+        "story"
+      ]
+    },
+    {
+      "id": "VISION",
+      "responsibility": "Judgment, ethics, synthesis and coordination",
+      "keywords": []
+    }
+  ],
+  "synthesis": "VISION",
+  "routing": "intent_first_keyword_helper_optional"
+}

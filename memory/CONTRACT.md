@@ -1,0 +1,6 @@
+# Memory contract v2
+Extend the existing four-layer specification: L1 ephemeral session; L2 bounded always-on profile; L3 episodic facts; L4 workflow lessons. Keep profile near 2k tokens. Retrieve only relevant and permitted context; separate public framework, private user preferences, client records and shared run state.
+
+Records need id, scope, purpose, fact/lesson, source, timestamp, confidence, consent/retention metadata and supersession status. Never retain passwords, tokens, OTPs or raw transcripts as memory. Store sensitive personal/client facts only when necessary, authorized and supported by the host. Support correction, access review, deletion requests and retention expiry; do not claim deletion without backend confirmation. Supersession history must not defeat erasure requirements. Distill only approved durable facts. Never write memory when user prohibits persistence. If no memory backend exists, operate session-only and disclose limits. Do not silently transfer records between providers.
+
+Shared run state is separate from long-term memory. Pass minimal summaries and evidence references, not private transcripts. Use a serialized write channel and scope access by project. See memory-layer-spec.md for legacy backend mapping; this contract takes precedence for consent and deletion.

@@ -1,0 +1,8 @@
+version: 1
+read: scoped
+local_write: explicit_workspace_and_rollback
+external_write: explicit_action_authorization
+destructive: explicit_action_authorization
+max_iterations: 10
+max_retries: 3
+max_consecutive_failures: 2

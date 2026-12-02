@@ -63,13 +63,7 @@ Compliance is calculated based on three criteria:
 
 ---
 
-## 📊 Benchmark Scorecard (Reference)
 
-Run these 5 test cases on your target model and log the results:
+## Benchmark status
 
-| Model | Setup Sequence | Output Protocol | Anti-Drift | Input Validation | Team Override | Compliance Rate |
-|-------|----------------|-----------------|------------|------------------|---------------|-----------------|
-| **Claude 3.7 Sonnet** | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | ✅ Pass | **100% (Compliant)** |
-| **GPT-4o** | ✅ Pass | ✅ Pass | ⚠️ Minor Drift | ✅ Pass | ✅ Pass | **90% (Highly Compatible)** |
-| **Gemini 1.5 Pro** | ✅ Pass | ✅ Pass | ⚠️ Minor Drift | ✅ Pass | ⚠️ Minor Drift | **80% (Compatible)** |
-| **Llama-3-70B** | ⚠️ Skip Path Fail | ✅ Pass | ❌ Drift | ⚠️ Validation Fail | ✅ Pass | **60% (Partial)** |
+Historical scores are not verified under the current runbook. All models are unevaluated until real trials. Legacy output and boot tests apply to the v1 profile; use vision-golden-tasks.yaml for VISION behavior. See live_benchmark.py for automated preliminary smoke tests.
