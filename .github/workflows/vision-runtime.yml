@@ -1,0 +1,43 @@
+name: VISION runtime and live smoke
+on:
+  push:
+    branches: [vision-v3.0]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deterministic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python tools/build_adapters.py --check
+      - run: python -m unittest discover -s tests -v
+      - run: python evals/score.py --self-test
+  live-smoke:
+    needs: deterministic
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: read
+      models: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Evaluate two real model IDs and multi-agent smoke
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python evals/live_benchmark.py --allow-provider --runtime-smoke --output live-results.json
+      - name: Preserve observed results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vision-live-smoke
+          path: live-results.json
+          if-no-files-found: warn
